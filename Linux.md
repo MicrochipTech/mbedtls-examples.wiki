@@ -24,7 +24,7 @@ mbedtls-examples/build $ cmake --build configure
 mbedtls-examples/build $ ./configure
 ```
 
-4. Use the public key to create the device certificate. See [[Provision]].
+4. Use the public key to create the device certificate. See [[Creating an Example PKI]].
 
 5. Build and run the provison program
 
