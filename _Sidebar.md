@@ -2,6 +2,7 @@
 2. [[Programs]]
    1. [[Configure]]
    2. [[Provision]]
+      1. [[Creating an Example PKI]]
    3. [[Connect]]
    4. [[Tests]]
 3. [[Build]]
