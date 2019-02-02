@@ -66,4 +66,5 @@ certificates into the device (provisioning).
 This creates the file that is used by provision.c to save the generated
 certificates into the secure element. 
 
-### Build the provisioning application with the exported header (provision.h)
+### Provisioning
+To continue onto the provisioning step build the provisioning application with the exported header (provision.h)
