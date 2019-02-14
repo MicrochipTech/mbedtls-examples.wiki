@@ -17,7 +17,7 @@ mbedtls-example/build $ cmake ../
 3. Build and run configure program
 
 ```
-mbedtls-examples/build $ cmake --build configure
+mbedtls-examples/build $ cmake --build . --target configure
 ``` 
 
 ```
@@ -29,7 +29,7 @@ mbedtls-examples/build $ ./configure
 5. Build and run the provison program
 
 ```
-mbedtls-examples/build $ cmake --build provision
+mbedtls-examples/build $ cmake --build . --target provision
 ``` 
 
 ```
@@ -39,7 +39,7 @@ mbedtls-examples/build $ ./provision
 6. Build and run the connect program
 
 ```
-mbedtls-examples/build $ cmake --build connect
+mbedtls-examples/build $ cmake --build . --target connect
 ``` 
 
 ```
